@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/likely_grouse_7613), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-26 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-26 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-26 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-26 |
