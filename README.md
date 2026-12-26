@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/likely_grouse_7613), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-26 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-21 |
 
 <!-- datadriven:index:end -->
