@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/likely_grouse_7613), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-12-26 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-26 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-26 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-26 |
